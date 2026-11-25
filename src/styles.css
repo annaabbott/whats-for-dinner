@@ -19,12 +19,12 @@ body {
 }
 
 a {
-  color: #285c3c;
+  color: #b88047;
   text-underline-offset: 0.2em;
 }
 
 a:focus-visible {
-  outline: 3px solid #285c3c;
+  outline: 3px solid #b88047;
   outline-offset: 4px;
 }
 
@@ -99,11 +99,11 @@ p {
   padding: 0.7rem 1.1rem;
   border-radius: 0.5rem;
   color: #fff;
-  background: #285c3c;
+  background: #b88047;
   font-weight: 600;
   text-decoration: none;
 }
 
 .button:hover {
-  background: #1c442b;
+  background: #b88047;
 }
